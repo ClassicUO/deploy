@@ -161,7 +161,7 @@
 		<files>
 			<file filename="ClassicUO.exe" hash="00de06f59d6c6518fe6c74a998c4794a" url="4a/ClassicUO.exe_00de06f59d6c6518fe6c74a998c4794a" />
 			<file filename="ClassicUO.exe.config" hash="85a933acdcbe62992f8c0032a3d3d2ce" url="ce/ClassicUO.exe.config_85a933acdcbe62992f8c0032a3d3d2ce" />
-			<file filename="cuo.dll" hash="54d8233f28c7612365cc995f7e4f016f" url="6f/cuo.dll_54d8233f28c7612365cc995f7e4f016f" />
+			<file filename="cuo.dll" hash="34040ba93e39c1287d84bbb4e20aa21f" url="1f/cuo.dll_34040ba93e39c1287d84bbb4e20aa21f" />
 			<file filename="cuoapi.dll" hash="2fbd9d072eefed8adc2f24e89ff71929" url="29/cuoapi.dll_2fbd9d072eefed8adc2f24e89ff71929" />
 			<file filename="System.Buffers.dll" hash="ecdfe8ede869d2ccc6bf99981ea96400" url="00/System.Buffers.dll_ecdfe8ede869d2ccc6bf99981ea96400" />
 			<file filename="System.Memory.dll" hash="f09441a1ee47fb3e6571a3a448e05baf" url="af/System.Memory.dll_f09441a1ee47fb3e6571a3a448e05baf" />
