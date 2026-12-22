@@ -131,32 +131,6 @@
 			<file filename="zlib.dll" hash="12180b59e1828516e42f801d25e48968" url="68/zlib.dll_12180b59e1828516e42f801d25e48968" />
 		</files>
 	</release>
-	<release name="ClassicUO 1.1.1.0" version="1.1.1.0" latest="True" beta="False">
-		<files>
-			<file filename="ClassicUO.Assets.pdb" hash="b9be3cb97a58ba398c7a75c0a87a1140" url="40/ClassicUO.Assets.pdb_b9be3cb97a58ba398c7a75c0a87a1140" />
-			<file filename="ClassicUO.exe" hash="7699675a0496953deec458369705e8e0" url="e0/ClassicUO.exe_7699675a0496953deec458369705e8e0" />
-			<file filename="ClassicUO.exe.config" hash="85a933acdcbe62992f8c0032a3d3d2ce" url="ce/ClassicUO.exe.config_85a933acdcbe62992f8c0032a3d3d2ce" />
-			<file filename="ClassicUO.IO.pdb" hash="e4986b6a9f5f92434a6e89096cf5e983" url="83/ClassicUO.IO.pdb_e4986b6a9f5f92434a6e89096cf5e983" />
-			<file filename="ClassicUO.pdb" hash="83cbfd24493420a8d2e3c903515b1e3a" url="3a/ClassicUO.pdb_83cbfd24493420a8d2e3c903515b1e3a" />
-			<file filename="ClassicUO.Renderer.pdb" hash="b3b387155ed0c336badf8315c9408b16" url="16/ClassicUO.Renderer.pdb_b3b387155ed0c336badf8315c9408b16" />
-			<file filename="ClassicUO.Utility.pdb" hash="7e6002a28c465e23020f3adbc0888db2" url="b2/ClassicUO.Utility.pdb_7e6002a28c465e23020f3adbc0888db2" />
-			<file filename="cuo.dll" hash="ec4485041a5ca7d2c7565dbc9dc7b3e9" url="e9/cuo.dll_ec4485041a5ca7d2c7565dbc9dc7b3e9" />
-			<file filename="cuo.pdb" hash="034701d15616790d33a7b276586b01da" url="da/cuo.pdb_034701d15616790d33a7b276586b01da" />
-			<file filename="cuoapi.dll" hash="a0f2e8e6947be13a4839cb3063176f83" url="83/cuoapi.dll_a0f2e8e6947be13a4839cb3063176f83" />
-			<file filename="FAudio.dll" hash="9eaf1b8ff0eec499fcdf04b523afd69c" url="9c/FAudio.dll_9eaf1b8ff0eec499fcdf04b523afd69c" />
-			<file filename="FNA.dll.config" hash="a783503c99a2f0add408965cbdf0de21" url="21/FNA.dll.config_a783503c99a2f0add408965cbdf0de21" />
-			<file filename="FNA.pdb" hash="99b761c8d6ea319f218398ad956932e1" url="e1/FNA.pdb_99b761c8d6ea319f218398ad956932e1" />
-			<file filename="FNA3D.dll" hash="afbed79f3f68c5a30bc71409cbf70594" url="94/FNA3D.dll_afbed79f3f68c5a30bc71409cbf70594" />
-			<file filename="libtheorafile.dll" hash="20cb361c6d30bc815f16483ee0729024" url="24/libtheorafile.dll_20cb361c6d30bc815f16483ee0729024" />
-			<file filename="MP3Sharp.pdb" hash="6901a6cf43da6014a25d3eff48824753" url="53/MP3Sharp.pdb_6901a6cf43da6014a25d3eff48824753" />
-			<file filename="SDL3.dll" hash="df33c94a9bdc9a2d484f2405e289e6d6" url="d6/SDL3.dll_df33c94a9bdc9a2d484f2405e289e6d6" />
-			<file filename="System.Buffers.dll" hash="ecdfe8ede869d2ccc6bf99981ea96400" url="00/System.Buffers.dll_ecdfe8ede869d2ccc6bf99981ea96400" />
-			<file filename="System.Memory.dll" hash="f09441a1ee47fb3e6571a3a448e05baf" url="af/System.Memory.dll_f09441a1ee47fb3e6571a3a448e05baf" />
-			<file filename="System.Numerics.Vectors.dll" hash="aaa2cbf14e06e9d3586d8a4ed455db33" url="33/System.Numerics.Vectors.dll_aaa2cbf14e06e9d3586d8a4ed455db33" />
-			<file filename="System.Runtime.CompilerServices.Unsafe.dll" hash="c610e828b54001574d86dd2ed730e392" url="92/System.Runtime.CompilerServices.Unsafe.dll_c610e828b54001574d86dd2ed730e392" />
-			<file filename="zlib.dll" hash="12180b59e1828516e42f801d25e48968" url="68/zlib.dll_12180b59e1828516e42f801d25e48968" />
-		</files>
-	</release>
 	<release name="ClassicUO 2.0.2.0" version="2.0.2.0" latest="False" beta="True">
 		<files>
 			<file filename="ClassicUO.exe" hash="00de06f59d6c6518fe6c74a998c4794a" url="4a/ClassicUO.exe_00de06f59d6c6518fe6c74a998c4794a" />
@@ -215,6 +189,32 @@
 			<file filename="System.Memory.dll" hash="f09441a1ee47fb3e6571a3a448e05baf" url="af/System.Memory.dll_f09441a1ee47fb3e6571a3a448e05baf" />
 			<file filename="System.Numerics.Vectors.dll" hash="aaa2cbf14e06e9d3586d8a4ed455db33" url="33/System.Numerics.Vectors.dll_aaa2cbf14e06e9d3586d8a4ed455db33" />
 			<file filename="System.Runtime.CompilerServices.Unsafe.dll" hash="c610e828b54001574d86dd2ed730e392" url="92/System.Runtime.CompilerServices.Unsafe.dll_c610e828b54001574d86dd2ed730e392" />
+		</files>
+	</release>
+	<release name="ClassicUO 1.1.1.0" version="1.1.1.0" latest="True" beta="False">
+		<files>
+			<file filename="ClassicUO.Assets.pdb" hash="b03422b13b17bf1384629cc1ac9e4fa5" url="a5/ClassicUO.Assets.pdb_b03422b13b17bf1384629cc1ac9e4fa5" />
+			<file filename="ClassicUO.exe" hash="a8cb9782f2e6cb94d8381566894cd0f4" url="f4/ClassicUO.exe_a8cb9782f2e6cb94d8381566894cd0f4" />
+			<file filename="ClassicUO.exe.config" hash="85a933acdcbe62992f8c0032a3d3d2ce" url="ce/ClassicUO.exe.config_85a933acdcbe62992f8c0032a3d3d2ce" />
+			<file filename="ClassicUO.IO.pdb" hash="ed24efcb843aee3652fa6a5c234565ba" url="ba/ClassicUO.IO.pdb_ed24efcb843aee3652fa6a5c234565ba" />
+			<file filename="ClassicUO.pdb" hash="569dccc6e23f109a2f192974e932b2b5" url="b5/ClassicUO.pdb_569dccc6e23f109a2f192974e932b2b5" />
+			<file filename="ClassicUO.Renderer.pdb" hash="3f05821cc1281a5012a20c2b295a4509" url="09/ClassicUO.Renderer.pdb_3f05821cc1281a5012a20c2b295a4509" />
+			<file filename="ClassicUO.Utility.pdb" hash="7919b1f602c91bd7cf6aa38cc93fdfc0" url="c0/ClassicUO.Utility.pdb_7919b1f602c91bd7cf6aa38cc93fdfc0" />
+			<file filename="cuo.dll" hash="b8a790e550cc97ae8c5c6f932502e1ca" url="ca/cuo.dll_b8a790e550cc97ae8c5c6f932502e1ca" />
+			<file filename="cuo.pdb" hash="3293a6d5a3e0d660243b410a6169fb15" url="15/cuo.pdb_3293a6d5a3e0d660243b410a6169fb15" />
+			<file filename="cuoapi.dll" hash="a2b055e8580e8513d8f73f4f66afa2a0" url="a0/cuoapi.dll_a2b055e8580e8513d8f73f4f66afa2a0" />
+			<file filename="FAudio.dll" hash="9eaf1b8ff0eec499fcdf04b523afd69c" url="9c/FAudio.dll_9eaf1b8ff0eec499fcdf04b523afd69c" />
+			<file filename="FNA.dll.config" hash="a783503c99a2f0add408965cbdf0de21" url="21/FNA.dll.config_a783503c99a2f0add408965cbdf0de21" />
+			<file filename="FNA.pdb" hash="99b761c8d6ea319f218398ad956932e1" url="e1/FNA.pdb_99b761c8d6ea319f218398ad956932e1" />
+			<file filename="FNA3D.dll" hash="afbed79f3f68c5a30bc71409cbf70594" url="94/FNA3D.dll_afbed79f3f68c5a30bc71409cbf70594" />
+			<file filename="libtheorafile.dll" hash="20cb361c6d30bc815f16483ee0729024" url="24/libtheorafile.dll_20cb361c6d30bc815f16483ee0729024" />
+			<file filename="MP3Sharp.pdb" hash="20ddcfdcc298a5afa19d98c1aa1ff5c3" url="c3/MP3Sharp.pdb_20ddcfdcc298a5afa19d98c1aa1ff5c3" />
+			<file filename="SDL3.dll" hash="df33c94a9bdc9a2d484f2405e289e6d6" url="d6/SDL3.dll_df33c94a9bdc9a2d484f2405e289e6d6" />
+			<file filename="System.Buffers.dll" hash="ecdfe8ede869d2ccc6bf99981ea96400" url="00/System.Buffers.dll_ecdfe8ede869d2ccc6bf99981ea96400" />
+			<file filename="System.Memory.dll" hash="f09441a1ee47fb3e6571a3a448e05baf" url="af/System.Memory.dll_f09441a1ee47fb3e6571a3a448e05baf" />
+			<file filename="System.Numerics.Vectors.dll" hash="aaa2cbf14e06e9d3586d8a4ed455db33" url="33/System.Numerics.Vectors.dll_aaa2cbf14e06e9d3586d8a4ed455db33" />
+			<file filename="System.Runtime.CompilerServices.Unsafe.dll" hash="c610e828b54001574d86dd2ed730e392" url="92/System.Runtime.CompilerServices.Unsafe.dll_c610e828b54001574d86dd2ed730e392" />
+			<file filename="zlib.dll" hash="12180b59e1828516e42f801d25e48968" url="68/zlib.dll_12180b59e1828516e42f801d25e48968" />
 		</files>
 	</release>
 </releases>
